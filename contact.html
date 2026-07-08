@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NÜSPACE</title>
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+  <!-- ===== Header Navbar (same as homepage) ===== -->
+  <header>
+    <div class="logo">
+      <img src="images/home/logo.jpg" alt="Logo">
+      <span class="site-name"><b>NÜSPACE</b></span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="newarrivals.html">New Arrivals</a></li>
+        <li><a href="promotions.html">Promotions</a></li>
+        <li><a href="policy.html">Policy</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="cart.html" id="cart-link">Cart (0)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="contact-hero">
+    <img src="images/contact/topbackground.jpg" alt="Contact Background" class="hero-img">
+
+    <div class="hero-content">
+      <h1>Contact Us</h1>
+      <p>Have any questions? We're here to assist you.</p>
+      <a href="#contact-form" class="btn">Send Us Message</a>
+    </div>
+  </section>
+
+  <!-- ===== Reach Out Section ===== -->
+  <section class="reach-out">
+    <div class="reach-text">
+      <h2>Reach Out!</h2>
+      <p>Tell us how we can help you.  
+      We are available to assist. Whether you just want to say hello or have a query regarding a product design or your most recent order. Our customer support representatives in Indonesia are eager to help.</p>
+    </div>
+    <div class="reach-cards">
+      <div class="card">📞 Call Us<br>
+        <span><a href="tel:+60172280815">+6017 228 0815</a></span>
+    </div>
+      <div class="card">📍 Location<br>
+        <span><a href="#map">Jalan Universiti, Bandar Barat, 31900 Kampar, Perak</a></span>
+    </div>
+      <div class="card">📧 Email Us<br>
+        <span><a href="mailto:nuspace30@gmail.com">nuspace30@gmail.com</a></span>
+    </div>
+      <div class="card">👩‍💼 Customer Service<br>
+        <span>Mon-Fri: 9.30am - 6.00pm</span>
+    </div>
+   </div>
+  </section>
+
+  <!-- ===== Google Map Section ===== -->
+  <section class="map-section">
+  <div id="map">
+  <h2>Find Us Here</h2>
+   <iframe
+    src="https://www.google.com/maps?q=Dewan+Tun+Dr+Ling+Liong+Sik,+UTAR&z=17&output=embed"
+    width="100%"
+    height="400"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy">
+   </iframe>>
+  </div>
+  </section>
+
+  <!-- ===== Contact Form ===== -->
+  <section class="contact-form-section" id="contact-form">
+    <h2>Send Us a Message</h2>
+    <p>Have a question? Drop us a message and we’ll get back to you soon.</p>
+
+    <form>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fname">First Name</label>
+          <input type="text" id="firstName" placeholder="First Name" required>
+        </div>
+        <div class="form-group">
+          <label for="lname">Last Name</label>
+          <input type="text" id="lastName" placeholder="Last Name" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" 
+           placeholder="xxx-xxx xxxx" 
+           required 
+           pattern="\d{3}-\d{3}\s\d{4}" 
+           title="Phone number format: xxx-xxx xxxx">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="xxxx@gmail.com" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" placeholder="Subject" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Write your message here..." rows="5" required></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit">Submit</button>
+    </form>
+  </section>
+
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="footer-box">
+      <h4>Our Company</h4>
+      <a href="home.html">About Us</a><br>
+    </div>
+    <div class="footer-box">
+      <h4>Policy</h4>
+      <a href="policy.html#return-policy">Return Policy</a>
+      <a href="policy.html#refund-policy">Refund Policy</a>
+      <a href="policy.html#payment-policy">Payment Security Policy</a>
+      <a href="policy.html#delivery-policy">Delivery Policy</a>
+      <a href="faq.html">FAQ</a>
+    </div>
+    <div class="footer-box">
+      <h4>Contact Us</h4>
+      <p>Email: <a href="mailto:nuspace30@gmail.com">nuspace30@gmail.com</a></p>
+      <p>Phone: <a href="tel:+60172280815">+60172280815 (zhihui)</a></p>
+      <p><a href="tel:+60195613287">+60195613287 (jiehong)</a></p>
+      <p><a href="tel:+60124287068">+60124287068 (sekpei)</a></p>
+      <p><a href="tel:+60125182271">+60125182271 (jinglie)</a></p>
+    </div>
+    <div class="footer-box follow-us">
+    <h4>Follow Us</h4>
+    <div class="payment-grid">
+      <a href="https://www.facebook.com/lin.zhi.hui.590640" target="_blank">
+        <img src="images/home/facebook.svg" alt="Facebook">
+      </a>
+      <a href="https://www.instagram.com/nuspace2025?igsh=ZXVwZzZlbng4NWQ1&utm_source=qr" target="_blank">
+        <img src="images/home/insatagram.png" alt="Instagram">
+      </a>
+    </div>
+  </div>
+    <div class="footer-box">
+      <h4>We Accept</h4>
+      <div class="payment-grid">
+        <img src="images/home/fpx.png" alt="Fpx">
+        <img src="images/home/visa.png" alt="Visa">
+        <img src="images/home/master.png" alt="Master Card">
+        <img src="images/home/paypal.png" alt="Pay Pal">
+        <img src="images/home/tng.png" alt="Touch N Go">
+        <img src="images/home/boost.webp" alt="Boost">
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Copyright ===== -->
+  <div class="copyright">
+    <p>&copy;2025 Nuspace. All rights reserved.</p>
+  </div>
+
+  <script src="js/contact.js"></script>
+</body>
+</html>

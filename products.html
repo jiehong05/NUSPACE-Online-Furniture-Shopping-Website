@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NÜSPACE</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/products.css">
+</head>
+
+<body>
+  <!-- ===== Navbar ===== -->
+  <header>
+    <div class="logo d-flex align-items-center">
+      <img src="images/home/logo.jpg" alt="Logo">
+      <span class="ms-2"><b>NÜSPACE</b></span>
+    </div>
+    <nav>
+      <ul class="d-flex list-unstyled gap-3 m-0">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="newarrivals.html">New Arrivals</a></li>
+        <li><a href="promotions.html">Promotions</a></li>
+        <li><a href="policy.html">Policy</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container-fluid mt-4">
+    <div class="row">
+      <!-- ===== Sidebar Filters ===== -->
+      <aside class="col-12 col-lg-3 mb-3">
+        <div class="p-3 border rounded shadow-sm bg-white">
+          <h5>Filters</h5>
+
+          <label class="form-label mt-2">Search</label>
+          <input type="text" id="search" class="form-control" placeholder="Search products...">
+
+          <label class="form-label mt-3">Category</label>
+          <select id="category" class="form-select">
+            <option value="all">All</option>
+            <option value="chair">Chair</option>
+            <option value="bed">Bed</option>
+            <option value="sofa">Sofa</option>
+            <option value="table">Table</option>
+            <option value="storage">Storage</option>
+            <option value="lighting">Lighting</option>
+          </select>
+
+          <label class="form-label mt-3">Max Price</label>
+          <input type="range" id="price" class="form-range" min="0" max="3000" step="50" value="3000">
+          <div id="price-value">RM 0 — RM 3000</div>
+        </div>
+      </aside>
+
+      <!-- ===== Product Grid ===== -->
+      <div class="col-12 col-lg-9">
+        <div id="product-list" class="row g-3">
+
+          <!-- ===== Chair ===== -->
+          <div class="col-12 section-title" data-section="chair">
+            <h2 class="h5 border-bottom pb-2">Chair</h2>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <div class="card h-100 product-card" data-title="Modern Chair" data-category="chair" data-price="64">
+              <img src="images/products/chair1.jpg" class="card-img-top" alt="Modern Chair">
+              <div class="card-body d-flex flex-column">
+                <h6 class="mb-1">Modern Chair</h6>
+                <p class="small text-secondary mb-2">Chair</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <div class="price fw-bold">RM 64</div>
+                  <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <div class="card h-100 product-card" data-title="Wooden Chair" data-category="chair" data-price="500">
+              <img src="images/products/chair2.jpg" class="card-img-top" alt="Wooden Chair">
+              <div class="card-body d-flex flex-column">
+                <h6 class="mb-1">Wooden Chair</h6>
+                <p class="small text-secondary mb-2">Chair</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <div class="price fw-bold">RM 500</div>
+                  <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Office Chair" data-category="chair" data-price="1800">
+        <img src="images/products/chair3.jpg" class="card-img-top" alt="Office Chair">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Office Chair</h6>
+          <p class="small text-secondary mb-2">Chair</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 1800</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Ergonomic Mesh Chair" data-category="chair" data-price="699">
+        <img src="images/products/chair4.jpg" class="card-img-top" alt="Ergonomic Mesh Chair">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Ergonomic Mesh Chair</h6>
+          <p class="small text-secondary mb-2">Chair</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 699</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Velvet Accent Chair" data-category="chair" data-price="429">
+        <img src="images/products/chair5.jpg" class="card-img-top" alt="Velvet Accent Chair">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Velvet Accent Chair</h6>
+          <p class="small text-secondary mb-2">Chair</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 429</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Bar Stool Set (2)" data-category="chair" data-price="349">
+        <img src="images/products/chair6.jpg" class="card-img-top" alt="Bar Stool Set">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Bar Stool Set</h6>
+          <p class="small text-secondary mb-2">Chair</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 349</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Gaming Chair" data-category="chair" data-price="999">
+    <img src="images/products/chair7.jpg" class="card-img-top" alt="Gaming Chair">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Gaming Chair</h6>
+      <p class="small text-secondary mb-2">Chair</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 999</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Rattan Lounge Chair" data-category="chair" data-price="299">
+    <img src="images/products/chair8.jpg" class="card-img-top" alt="Rattan Lounge Chair">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Rattan Lounge Chair</h6>
+      <p class="small text-secondary mb-2">Chair</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 299</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- ===== Bed ===== -->
+    <div class="col-12 section-title mt-2" data-section="bed">
+      <h2 class="h5 border-bottom pb-2">Bed</h2>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="King Size Bed" data-category="bed" data-price="1500">
+        <img src="images/products/bed1.jpg" class="card-img-top" alt="King Size Bed">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">King Size Bed</h6>
+          <p class="small text-secondary mb-2">Bed</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 1500</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Single Bed" data-category="bed" data-price="800">
+        <img src="images/products/bed2.jpg" class="card-img-top" alt="Single Bed">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Single Bed</h6>
+          <p class="small text-secondary mb-2">Bed</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 800</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Luxury Bed" data-category="bed" data-price="1800">
+        <img src="images/products/bed3.jpg" class="card-img-top" alt="Luxury Bed">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Luxury Bed</h6>
+          <p class="small text-secondary mb-2">Bed</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 1800</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Storage Bed Queen" data-category="bed" data-price="1399">
+        <img src="images/products/bed4.jpg" class="card-img-top" alt="Storage Bed Queen">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Storage Bed Queen</h6>
+          <p class="small text-secondary mb-2">Bed</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 1399</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Bunk Bed Steel" data-category="bed" data-price="999">
+        <img src="images/products/bed5.jpg" class="card-img-top" alt="Bunk Bed Steel">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Bunk Bed Steel</h6>
+          <p class="small text-secondary mb-2">Bed</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 999</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Platform Bed Minimal" data-category="bed" data-price="1199">
+        <img src="images/products/bed6.jpg" class="card-img-top" alt="Platform Bed Minimal">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Platform Bed Minimal</h6>
+          <p class="small text-secondary mb-2">Bed</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 1199</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Tatami Platform Bed" data-category="bed" data-price="1099">
+    <img src="images/products/bed7.jpg" class="card-img-top" alt="Tatami Platform Bed">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Tatami Platform Bed</h6>
+      <p class="small text-secondary mb-2">Bed</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 1099</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Daybed with Trundle" data-category="bed" data-price="1299">
+    <img src="images/products/bed8.jpg" class="card-img-top" alt="Daybed with Trundle">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Daybed with Trundle</h6>
+      <p class="small text-secondary mb-2">Bed</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 1299</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- ===== Sofa ===== -->
+    <div class="col-12 section-title mt-2" data-section="sofa">
+      <h2 class="h5 border-bottom pb-2">Sofa</h2>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="2-Seater Fabric Sofa" data-category="sofa" data-price="899">
+        <img src="images/products/sofa1.jpg" class="card-img-top" alt="2-Seater Fabric Sofa">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">2-Seater Fabric Sofa</h6>
+          <p class="small text-secondary mb-2">Sofa</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 899</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="L-Shaped Sectional" data-category="sofa" data-price="1999">
+        <img src="images/products/sofa-2.jpg" class="card-img-top" alt="L-Shaped Sectional">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">L-Shaped Sectional</h6>
+          <p class="small text-secondary mb-2">Sofa</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 1999</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Recliner Sofa" data-category="sofa" data-price="1599">
+        <img src="images/products/sofa3.jpg" class="card-img-top" alt="Recliner Sofa">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Recliner Sofa</h6>
+          <p class="small text-secondary mb-2">Sofa</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 1599</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="3-Seater Linen Sofa" data-category="sofa" data-price="1299">
+        <img src="images/products/sofa4.jpg" class="card-img-top" alt="3-Seater Linen Sofa">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">3-Seater Linen Sofa</h6>
+          <p class="small text-secondary mb-2">Sofa</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 1299</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Sofa Bed Foldable" data-category="sofa" data-price="899">
+        <img src="images/products/sofa-5.jpg" class="card-img-top" alt="Sofa Bed Foldable">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Sofa Bed Foldable</h6>
+          <p class="small text-secondary mb-2">Sofa</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 899</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Leather Loveseat" data-category="sofa" data-price="1899">
+        <img src="images/products/sofa6.jpg" class="card-img-top" alt="Leather Loveseat">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Leather Loveseat</h6>
+          <p class="small text-secondary mb-2">Sofa</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 1899</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Modular Sectional 5-Seater" data-category="sofa" data-price="2999">
+    <img src="images/products/sofa7.jpg" class="card-img-top" alt="Modular Sectional 5-Seater">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Modular Sectional 5-Seater</h6>
+      <p class="small text-secondary mb-2">Sofa</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 2999</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Fabric Loveseat Compact" data-category="sofa" data-price="1099">
+    <img src="images/products/sofa8.jpg" class="card-img-top" alt="Fabric Loveseat Compact">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Fabric Loveseat Compact</h6>
+      <p class="small text-secondary mb-2">Sofa</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 1099</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- ===== Table ===== -->
+    <div class="col-12 section-title mt-2" data-section="table">
+      <h2 class="h5 border-bottom pb-2">Table</h2>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Coffee Table Oak" data-category="table" data-price="349">
+        <img src="images/products/table1.jpg" class="card-img-top" alt="Coffee Table Oak">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Coffee Table Oak</h6>
+          <p class="small text-secondary mb-2">Table</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 349</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Dining Table 4-Seater" data-category="table" data-price="799">
+        <img src="images/products/table2.jpg" class="card-img-top" alt="Dining Table 4-Seater">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Dining Table 4-Seater</h6>
+          <p class="small text-secondary mb-2">Table</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 799</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Study Desk Minimal" data-category="table" data-price="459">
+        <img src="images/products/table3.jpg" class="card-img-top" alt="Study Desk Minimal">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Study Desk Minimal</h6>
+          <p class="small text-secondary mb-2">Table</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 459</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Round Side Table" data-category="table" data-price="199">
+        <img src="images/products/table4.jpg" class="card-img-top" alt="Round Side Table">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Round Side Table</h6>
+          <p class="small text-secondary mb-2">Table</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 199</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Extendable Dining Table" data-category="table" data-price="1299">
+        <img src="images/products/table5.jpg" class="card-img-top" alt="Extendable Dining Table">
+        <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Extendable Dining Table</h6>
+          <p class="small text-secondary mb-2">Table</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 1299</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+      <div class="card h-100 product-card" data-title="Glass Coffee Table" data-category="table" data-price="389">
+       <img src="images/products/table6.jpg" class="card-img-top" alt="Glass Coffee Table">
+       <div class="card-body d-flex flex-column">
+          <h6 class="mb-1">Glass Coffee Table</h6>
+          <p class="small text-secondary mb-2">Table</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="price fw-bold">RM 389</div>
+            <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Console Table Slim" data-category="table" data-price="279">
+    <img src="images/products/table7.jpg" class="card-img-top" alt="Console Table Slim">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Console Table Slim</h6>
+      <p class="small text-secondary mb-2">Table</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 279</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Standing Desk Electric" data-category="table" data-price="1699">
+    <img src="images/products/table8.jpg" class="card-img-top" alt="Standing Desk Electric">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Standing Desk Electric</h6>
+      <p class="small text-secondary mb-2">Table</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 1699</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- Storage -->
+    <div class="col-12 section-title mt-2" data-section="storage">
+      <h2 class="h5 border-bottom pb-2">Storage</h2>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Wardrobe 3-Door" data-category="storage" data-price="1499">
+    <img src="images/products/storage1.jpg" class="card-img-top" alt="Wardrobe 3-Door">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Wardrobe 3-Door</h6>
+      <p class="small text-secondary mb-2">Storage</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 1499</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Shoe Cabinet 2-Tier" data-category="storage" data-price="259">
+    <img src="images/products/storage2.jpg" class="card-img-top" alt="Shoe Cabinet 2-Tier">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Shoe Cabinet 2-Tier</h6>
+      <p class="small text-secondary mb-2">Storage</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 259</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Bookshelf 5-Tier" data-category="storage" data-price="329">
+    <img src="images/products/storage3.jpg" class="card-img-top" alt="Bookshelf 5-Tier">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Bookshelf 5-Tier</h6>
+      <p class="small text-secondary mb-2">Storage</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 329</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="TV Cabinet 180cm" data-category="storage" data-price="799">
+    <img src="images/products/storage4.jpg" class="card-img-top" alt="TV Cabinet 180cm">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">TV Cabinet 180cm</h6>
+      <p class="small text-secondary mb-2">Storage</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 799</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Drawer Chest 6" data-category="storage" data-price="599">
+    <img src="images/products/storage5.jpg" class="card-img-top" alt="Drawer Chest 6">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Drawer Chest 6</h6>
+      <p class="small text-secondary mb-2">Storage</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 599</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Kitchen Cabinet Set" data-category="storage" data-price="2199">
+    <img src="images/products/storage6.jpg" class="card-img-top" alt="Kitchen Cabinet Set">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Kitchen Cabinet Set</h6>
+      <p class="small text-secondary mb-2">Storage</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 2199</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Nightstand Pair" data-category="storage" data-price="349">
+    <img src="images/products/storage7.jpg" class="card-img-top" alt="Nightstand Pair">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Nightstand Pair</h6>
+      <p class="small text-secondary mb-2">Storage</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 349</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Display Cabinet Glass" data-category="storage" data-price="1299">
+    <img src="images/products/storage8.jpg" class="card-img-top" alt="Display Cabinet Glass">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Display Cabinet Glass</h6>
+      <p class="small text-secondary mb-2">Storage</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 1299</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Lighting ===== -->
+    <div class="col-12 section-title mt-2" data-section="lighting">
+      <h2 class="h5 border-bottom pb-2">Lighting</h2>
+    </div>
+
+    <div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Floor Lamp Arc" data-category="lighting" data-price="259">
+    <img src="images/products/lighting1.jpg" class="card-img-top" alt="Floor Lamp Arc">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Floor Lamp Arc</h6>
+      <p class="small text-secondary mb-2">Lighting</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 259</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Table Lamp Nordic" data-category="lighting" data-price="129">
+    <img src="images/products/lighting2.jpg" class="card-img-top" alt="Table Lamp Nordic">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Table Lamp Nordic</h6>
+      <p class="small text-secondary mb-2">Lighting</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 129</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Pendant Light Trio" data-category="lighting" data-price="399">
+    <img src="images/products/lighting3.jpg" class="card-img-top" alt="Pendant Light Trio">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Pendant Light Trio</h6>
+      <p class="small text-secondary mb-2">Lighting</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 399</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Ceiling Light LED" data-category="lighting" data-price="179">
+    <img src="images/products/lighting4.jpg" class="card-img-top" alt="Ceiling Light LED">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Ceiling Light LED</h6>
+      <p class="small text-secondary mb-2">Lighting</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 179</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Wall Sconce Pair" data-category="lighting" data-price="219">
+    <img src="images/products/lighting5.jpg" class="card-img-top" alt="Wall Sconce Pair">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Wall Sconce Pair</h6>
+      <p class="small text-secondary mb-2">Lighting</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 219</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Desk Lamp Adjustable" data-category="lighting" data-price="149">
+    <img src="images/products/lighting6.jpg" class="card-img-top" alt="Desk Lamp Adjustable">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Desk Lamp Adjustable</h6>
+      <p class="small text-secondary mb-2">Lighting</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 149</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Bedside Lamp Set" data-category="lighting" data-price="189">
+    <img src="images/products/lighting7.jpg" class="card-img-top" alt="Bedside Lamp Set">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Bedside Lamp Set</h6>
+      <p class="small text-secondary mb-2">Lighting</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 189</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-sm-6 col-lg-4">
+  <div class="card h-100 product-card" data-title="Chandelier 8-Light" data-category="lighting" data-price="899">
+    <img src="images/products/lighting8.jpg" class="card-img-top" alt="Chandelier 8-Light">
+    <div class="card-body d-flex flex-column">
+      <h6 class="mb-1">Chandelier 8-Light</h6>
+      <p class="small text-secondary mb-2">Lighting</p>
+      <div class="mt-auto d-flex justify-content-between align-items-center">
+        <div class="price fw-bold">RM 899</div>
+        <button type="button" class="btn btn-sm btn-outline-dark add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="footer-box">
+      <h4>Our Company</h4>
+      <a href="home.html">About Us</a><br>
+    </div>
+    <div class="footer-box">
+      <h4>Policy</h4>
+      <a href="policy.html#return-policy">Return Policy</a>
+      <a href="policy.html#refund-policy">Refund Policy</a>
+      <a href="policy.html#payment-policy">Payment Security Policy</a>
+      <a href="policy.html#delivery-policy">Delivery Policy</a>
+      <a href="faq.html">FAQ</a>
+    </div>
+    <div class="footer-box">
+      <h4>Contact Us</h4>
+      <p>Email: <a href="mailto:nuspace@gmail.com">nuspace@gmail.com</a></p>
+      <p>Phone: <a href="tel:+60172280815">+60172280815 (zhihui)</a></p>
+      <p><a href="tel:+60195613287">+60195613287 (jiehong)</a></p>
+      <p><a href="tel:+60124287068">+60124287068 (sekpei)</a></p>
+      <p><a href="tel:+60125182271">+60125182271 (jinglie)</a></p>
+    </div>
+    <div class="footer-box follow-us">
+    <h4>Follow Us</h4>
+    <div class="payment-grid">
+      <a href="https://www.facebook.com/lin.zhi.hui.590640" target="_blank">
+        <img src="images/home/facebook.svg" alt="Facebook">
+      </a>
+      <a href="https://www.instagram.com/nuspace2025?igsh=ZXVwZzZlbng4NWQ1&utm_source=qr" target="_blank">
+        <img src="images/home/insatagram.png" alt="Instagram">
+      </a>
+    </div>
+  </div>
+    <div class="footer-box">
+      <h4>We Accept</h4>
+      <div class="payment-grid">
+        <img src="images/home/fpx.png" alt="Fpx">
+        <img src="images/home/visa.png" alt="Visa">
+        <img src="images/home/master.png" alt="Master Card">
+        <img src="images/home/paypal.png" alt="Pay Pal">
+        <img src="images/home/tng.png" alt="Touch N Go">
+        <img src="images/home/boost.webp" alt="Boost">
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Copyright ===== -->
+  <div class="copyright">
+    <p>&copy;2025 Nuspace. All rights reserved.</p>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>
